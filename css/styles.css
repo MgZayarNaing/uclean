@@ -61,10 +61,54 @@ nav .support .book {
     border-radius: 24px;
 }
 
-.support .book a{
+.support .book a {
     color: white;
     font-weight: 400;
     font-size: 15px;
 }
 
 /* Header Seaction End */
+
+/* banner seaction start */
+.banner {
+    width: 100%;
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+}
+
+.banner .left {
+    width: 45%;
+    height: 100%;
+    justify-content: center;
+    /* align-items: center; */
+    display: flex;
+    flex-direction: column;
+}
+
+.banner .left .banner-btn {
+    width: 200px;
+    height: 30px;
+    background-color: #48B1FB;
+    border: none;
+    border-radius: 24px;
+}
+
+.banner-btn a {
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+
+}
+
+.banner .right {
+    width: 45%;
+    height: 100%;
+}
+
+.banner .right img {
+    width: 600px;
+    height: 700px;
+}
+
+/* banner seaction end */
